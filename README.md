@@ -1,2 +1,2 @@
 # new--student-fees-system
-this is my first git repository
+This is my first git repository
